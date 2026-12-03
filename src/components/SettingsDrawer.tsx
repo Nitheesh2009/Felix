@@ -17,6 +17,7 @@ import {
   Power,
   RotateCcw,
   Sparkles,
+  Users,
   Volume2,
   X,
 } from 'lucide-react';
@@ -790,6 +791,29 @@ export function SettingsDrawer({
                     <dd className="text-slate-200">Server-side proxy only</dd>
                   </div>
                 </dl>
+              </section>
+
+              {/* 8. Creators */}
+              <section
+                className="space-y-3 pt-5 border-t border-sky-400/12"
+                data-testid="settings-section-creators"
+              >
+                <div className="flex items-center gap-2">
+                  <Users className="w-4 h-4 text-sky-300 shrink-0" aria-hidden="true" />
+                  <h3 className="text-xs font-semibold text-slate-100">Creators</h3>
+                </div>
+                <div className="rounded-xl border border-sky-400/14 bg-[#0A1328]/72 px-3.5 py-3 space-y-2 text-xs">
+                  <div className="flex items-center justify-between gap-4">
+                    <span className="text-slate-400">Created by</span>
+                    <span className="font-semibold tracking-wide text-sky-100">
+                      NITHEESH KUMAR R
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between gap-4">
+                    <span className="text-slate-400">Built with</span>
+                    <span className="font-medium text-slate-200">AI Studio</span>
+                  </div>
+                </div>
               </section>
             </div>
           )}
