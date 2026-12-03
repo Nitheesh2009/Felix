@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS — Real-Time Voice Assistant",
+  "description": "Futuristic real-time bidirectional voice AI assistant powered by Gemini Live API with natural English and Tamil conversation support.",
+  "requestFramePermissions": ["microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
